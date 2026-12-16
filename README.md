@@ -11,7 +11,7 @@
 ## Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,html,css,cpp,cs,dotnet,mongodb,aws,python,sqlite" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,html,css,js,cpp,cs,dotnet,mongodb,aws,python,sqlite" />
 </p>
 
 ## GitHub Statistics
