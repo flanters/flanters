@@ -1,6 +1,6 @@
 <h1 align="center">Fernanda Bezzoni</h1>
 <p align="center">
-  <img src="./fundofe.gif" width="60%" />
+  <img src="./fundofe.gif" width="75%" />
 </p>
 
 <h4 align="center">Undergraduate student in Information Systems</h4>
