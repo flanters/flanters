@@ -25,10 +25,8 @@
 ## Contributions
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/flanters/flanters/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/flanters/flanters/output/github-contribution-grid-snake.svg" alt="snake animation" />
 </p>
-
----
 
 ## Contacts
 
@@ -39,5 +37,4 @@
 </p>
 
 ---
-
 > "I can feel the thunder that's breaking in your heart." - Tobias Forge
