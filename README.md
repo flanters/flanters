@@ -1,16 +1,43 @@
-## Hi there 👋
+<h1 align="center">Fernanda Bezzoni</h1>
 
-<!--
-**flanters/flanters** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<h4 align="center">Undergraduate student in Information Systems</h4>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=flanters&theme=tokyonight" />
+</div>
+
+
+## Technologies
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,cplusplus,csharp,dotnet,mongodb,amazonaws,python,sqlite" />
+</p>
+
+## GitHub Statistics
+
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=flanters&show_icons=true&theme=tokyonight"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=flanters&layout=compact&theme=tokyonight"/>
+</div>
+
+
+## Contributions
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/flanters/flanters/output/github-contribution-grid-snake.svg" />
+</p>
+
+---
+
+## Contacts
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/fernanda-jeronymo/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+  </a>
+</p>
+
+---
+
+> "I can feel the thunder that's breaking in your heart." - Tobias Forge
